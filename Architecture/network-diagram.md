@@ -1,6 +1,6 @@
 # Architecture Diagram
 
-Architecture diagram will be added in future updates.
+![Neon Fortress VPN Architecture](architecture-diagram.png)
 
 ## Components
 
