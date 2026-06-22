@@ -45,6 +45,11 @@ Screenshots demonstrating installation, configuration, and VPN deployment are av
 * Infrastructure Hardening
 * Troubleshooting and Validation
 
+## Architecture
+
+![Architecture Diagram](Architecture/architecture-diagram.png)
+
+
 ## Project Outcome
 
 Successfully deployed a functional WireGuard VPN server on Ubuntu and validated secure tunnel creation through the wg0 interface.
